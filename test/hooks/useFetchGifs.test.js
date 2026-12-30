@@ -1,7 +1,7 @@
 import { renderHook, waitFor } from "@testing-library/react";
 import { useFetchGifs } from "../../src/hooks/useFetchGifs";
 
-/* eslint-disable no-undef */
+ 
 describe('Pruebas en el hook useFetchGifs', () => { 
   test('Debe regresar el estado inicial', () => { 
     const category = 'test';

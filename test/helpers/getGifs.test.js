@@ -1,4 +1,3 @@
-import { string } from "prop-types";
 import { getGifs } from "../../src/helpers/getGifs"
 
 describe('Pruebas del getGifs', () => {
