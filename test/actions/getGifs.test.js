@@ -1,5 +1,4 @@
-import { string } from "prop-types";
-import { getGifs } from "../../src/helpers/getGifs"
+import { getGifs } from "../../src/actions/get-gifs-by-query"
 
 describe('Pruebas del getGifs', () => {
   test('Debe retornar un objeto gif con id, title y url', async() => { 

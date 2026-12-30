@@ -1,17 +1,20 @@
-import { useState } from 'react';
-import PropTypes from 'prop-types';
+import { useState, type ChangeEvent, type FormEvent } from 'react';
 
-export const AddCategory = ({ onNewCategory }) => {
+interface AddCategoryProps {
+  onNewCategory: (category: string) => void;
+}
+
+export const AddCategory = ({ onNewCategory }: AddCategoryProps) => {
 
   // Hooks
   const [inputValue, setInputValue] = useState('')
 
   // Funciones
-  const onInputChange = ({ target }) => {
+  const onInputChange = ({ target }: ChangeEvent<HTMLInputElement>) => {
     setInputValue(target.value);
   }
 
-  const onSubmit = (event) => {
+  const onSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const newValue = inputValue.trim();
 
@@ -33,8 +36,4 @@ export const AddCategory = ({ onNewCategory }) => {
       />
     </form>
   )
-}
-
-AddCategory.propTypes = {
-  onNewCategory: PropTypes.func.isRequired
 }

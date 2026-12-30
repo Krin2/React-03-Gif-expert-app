@@ -5,12 +5,15 @@
   - les coloca el titulo
   - los presenta
 */
-import PropTypes from 'prop-types';
 import { GifItems } from "./GifItems";
 import { useFetchGifs } from "../hooks/useFetchGifs";
 
 
-export const GifGrid = ({ category }) => {
+interface GifGridProps {
+  category: string;
+}
+
+export const GifGrid = ({ category }: GifGridProps) => {
 
   // Hooks
   const { images, isLoading } = useFetchGifs(category);
@@ -34,8 +37,4 @@ export const GifGrid = ({ category }) => {
       </div>
     </>
   )
-}
-
-GifGrid.propTypes = {
-  category: PropTypes.string.isRequired
 }
